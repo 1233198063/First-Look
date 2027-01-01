@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — Alex Rivera</title>
+<style>
+  :root { --text: #1a1a1a; --muted: #5a5a5a; --accent: #6d28d9; --line: #e7e5e4; --sans: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; --mono: "Courier New", monospace; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: var(--sans); color: var(--text); background: #fafaf9; }
+  nav { padding: 16px 24px; }
+  nav a { font-size: 16px; color: var(--text); text-decoration: none; padding: 12px 0; display: inline-block; }
+  h1 { font-size: 40px; padding: 0 24px; margin: 16px 0 24px; }
+  .project { margin: 0 24px 24px; padding: 24px; background: #fff; border: 1px solid var(--line); border-radius: 12px; max-width: 760px; }
+  .project h2 { font-size: 24px; margin: 0 0 8px; }
+  .project p { font-size: 16px; line-height: 1.6; color: var(--muted); }
+  .project .meta { font-size: 14px; font-family: var(--mono); }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-block; border-radius: 8px; padding: 12px 24px; font-size: 16px; font-weight: 600; text-decoration: none; background: var(--accent); color: #fff; }
+  .btn.secondary { background: transparent; color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
+</style>
+</head>
+<body>
+  <nav><a href="/demo/portfolio">← Back to home</a></nav>
+  <h1>All projects</h1>
+  <div class="project" id="ai-resume-analyzer">
+    <h2>AI Resume Analyzer</h2>
+    <p class="meta">2026 · next.js · claude · zod · vitest</p>
+    <p>Upload a résumé and a job description; the analyzer extracts skills with structured outputs, scores the match and writes concrete suggestions. Includes an eval set of 120 anonymised résumés.</p>
+    <div class="actions">
+      <a class="btn" href="/demo/portfolio/live/ai-resume-analyzer">Live demo</a>
+      <a class="btn secondary" href="/demo/portfolio/github/ai-resume-analyzer">View on GitHub</a>
+    </div>
+  </div>
+  <div class="project" id="weather-dashboard">
+    <h2>Weather Dashboard</h2>
+    <p class="meta">2025 · react · service workers</p>
+    <p>Offline-first forecast dashboard with animated SVG weather icons.</p>
+  </div>
+  <div class="project" id="pixel-art-editor">
+    <h2>Pixel Art Editor</h2>
+    <p class="meta">2024 · canvas · typescript</p>
+    <p>Layered pixel editor with undo history and GIF export.</p>
+  </div>
+</body>
+</html>
